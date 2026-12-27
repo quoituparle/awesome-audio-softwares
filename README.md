@@ -138,6 +138,7 @@ Spectrograms, MIR tools, loudness meters, and review utilities.
 - [DIP Bench](https://github.com/Frieve-A/dipbench) ![](https://shvyac.github.io/b/Frieve-A/dipbench.svg) - Digital piano benchmark tool by Frieve-A.
 - [Audio Review](https://github.com/Frieve-A/audioreview) ![](https://shvyac.github.io/b/Frieve-A/audioreview.svg) - Source for an audio equipment review site by Frieve-A with objective evaluations of headphones, speakers, and amplifiers.
 - [ABX Blind Test](https://theaudiostuff.com/tools/abx-test/) - Browser-based ABX tester with built-in test pairs or two files of your own, level matching and a fixed round count; runs locally, no upload.
+- [ToneSeam WAV Loop Point Checker](https://toneseam.com/wav-loop-checker/) - Free browser tool for inspecting WAV loop points and MIDI root notes locally. Includes matching test files with and without loop markers.
 
 ---
 
